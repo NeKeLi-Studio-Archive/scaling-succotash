@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "tnttrawa",
+  "version": "${version}",
+  "name": "TNT i Trawa",
+  "description": "TNT nie wybucha, a blok trawy tak.",
+  "environment": "*",
+  "entrypoints": { "main": ["pl.tnttrawa.TntTrawa"] },
+  "mixins": ["tnttrawa.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
